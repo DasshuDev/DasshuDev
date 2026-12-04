@@ -2,6 +2,14 @@
 
 ---
 
-![Better Gauntlets](https://github.com/DasshuDev/BetterGauntlets): ![Mod Version](https://api.geode-sdk.org/v1/mods/dasshu.better-gauntlets/status_badge?stat=version) ![Downloads](https://api.geode-sdk.org/v1/mods/dasshu.better-gauntlets/status_badge?stat=downloads)
+![Better Gauntlets](https://github.com/DasshuDev/BetterGauntlets):
 
-![Badgified](https://github.com/DasshuDev/Badgified): ![Mod Version](https://api.geode-sdk.org/v1/mods/dasshu.badgified/status_badge?stat=version) ![Downloads](https://api.geode-sdk.org/v1/mods/dasshu.badgified/status_badge?stat=downloads)
+![Mod Version](https://api.geode-sdk.org/v1/mods/dasshu.better-gauntlets/status_badge?stat=version)
+![Downloads](https://api.geode-sdk.org/v1/mods/dasshu.better-gauntlets/status_badge?stat=downloads)
+![GD Version](https://api.geode-sdk.org/v1/mods/dasshu.better-gauntlets/status_badge?stat=gd_version)
+
+![Badgified](https://github.com/DasshuDev/Badgified):
+
+![Mod Version](https://api.geode-sdk.org/v1/mods/dasshu.badgified/status_badge?stat=version)
+![Downloads](https://api.geode-sdk.org/v1/mods/dasshu.badgified/status_badge?stat=downloads)
+![GD Version](https://api.geode-sdk.org/v1/mods/dasshu.badgified/status_badge?stat=gd_version)
